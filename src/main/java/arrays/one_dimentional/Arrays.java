@@ -1,4 +1,4 @@
-package arrays;
+package arrays.one_dimentional;
 
 import java.util.Scanner;
 
@@ -45,15 +45,15 @@ public class Arrays {
 
 
 
-        int[] numbers = new int[5];
-        numbers[0] = 10;
-        numbers[1] = 20;
-        numbers[2] = 30;
-        numbers[3] = 40;
-        numbers[4] = 90;
+        int[] numberss = new int[5];
+        numberss[0] = 10;
+        numberss[1] = 20;
+        numberss[2] = 30;
+        numberss[3] = 40;
+        numberss[4] = 90;
 
-        for(int i=0; i<numbers.length; i++) {
-            System.out.println(numbers[i]);
+        for(int i=0; i<numberss.length; i++) {
+            System.out.println(numberss[i]);
         }
     }
 }
